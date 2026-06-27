@@ -1,0 +1,31 @@
+.MyLogo{
+    width: 10rem;
+    height: 4.5rem;
+}
+.MyLogosidenav{
+    width: 22rem;
+    height: 10rem;
+}
+.menubackground {
+    transition: all ease 0.2s;
+}
+.menubackground:hover {
+    color: #004d40;
+}
+.motion {
+    transition: all ease 0.2s;
+}
+.boxshape {
+    border-radius: 20px;
+}
+.selected:hover {
+    .boxshape {
+        background-color: rgba(0, 77, 64, 1);
+    }
+    .motion {
+        color: #1de9b6;
+        transform: translateX(10px);
+    }
+
+}
+

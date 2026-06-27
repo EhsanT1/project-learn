@@ -1,0 +1,6 @@
+.sidenav {
+    border-radius: 20px;
+}
+.blurbackground {
+    background: linear-gradient(rgba(0, 77, 64, 0.7), rgba(100, 255, 218, 1));
+}

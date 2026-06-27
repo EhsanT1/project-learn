@@ -7,27 +7,81 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/edit.css">
 
 </head>
 <body>
-    <nav>
+    <nav class="teal darken-2" z-depth-6>
         <div class="nav-wrapper">
-        <a href="#!" class="brand-logo">Logo</a>
-        <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
-        <ul class="right hide-on-med-and-down">
-            <li><a href="sass.html">Sass</a></li>
-            <li><a href="badges.html">Components</a></li>
-            <li><a href="collapsible.html">Javascript</a></li>
-            <li><a href="mobile.html">Mobile</a></li>
-        </ul>
+            <a href="#!" class="brand-logo">
+                <img src="#" alt="Logo" class="MyLogo">
+            </a>
+            <a href="#" data-target="mobile-demo" class="sidenav-trigger">
+                <i class="material-icons menubackground">
+                    menu
+                </i>
+            </a>
+            <ul class="right hide-on-med-and-down">
+                <li>
+                    <a href="sass.html">
+                        Sass
+                    </a>
+                </li>
+                <li>
+                    <a href="badges.html">
+                        Components
+                    </a>
+                </li>
+                <li>
+                    <a href="collapsible.html">
+                        Javascript
+                    </a>
+                </li>
+                <li>
+                    <a href="mobile.html">
+                        Mobile
+                    </a>
+                </li>
+            </ul>
         </div>
     </nav>
 
-    <ul class="sidenav" id="mobile-demo">
-        <li><a href="sass.html">Sass</a></li>
-        <li><a href="badges.html">Components</a></li>
-        <li><a href="collapsible.html">Javascript</a></li>
-        <li><a href="mobile.html">Mobile</a></li>
+    <ul class="sidenav boxshape blurbackground" id="mobile-demo">
+        <li>
+            <div>
+                <img src="#" alt="Logo" class="MyLogosidenav">
+            </div>
+        </li>
+        <li>
+            <div class="divider">
+                
+            </div>
+        </li>
+        
+        <li class="selected">
+            <a class="motion  boxshape" href="#!">
+                Third Link With Waves
+            </a>
+        </li>
+
+        <li class="selected">
+            <a class="motion  boxshape" href="#!">
+                Third Link With Waves
+            </a>
+        </li>
+
+        <li class="selected">
+            <a class="motion  boxshape" href="#!">
+                Third Link With Waves
+            </a>
+        </li>
+
+        <li class="selected">
+            <a class="motion  boxshape" href="#!">
+                Third Link With Waves
+            </a>
+        </li>
+        
     </ul>
     
 
